@@ -23,30 +23,41 @@ At least, if you are programmer, first you should enter the /app/scripts directo
 
 This file defines all procedures to build this software with [grunt](http://gruntjs.com/).
 
-### /package.json
+### [/package.json](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/package.json)
 
 The building procedures are using many sub tasks for the grunt. This file defines the used sub tasks.
 
-### /bower.js
+### [/bower.js](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/bower.js)
 
 This software is using [bower](http://bower.io/) to manage packages. This software is using [Polymer 0.5](https://www.polymer-project.org/0.5/), and this file defines each polymer components as depended packages.
 
-### /.jshintrc
+### [/.jshintrc](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/.jshintrc)
 
 [JSHint](http://jshint.com/) is a software to check the Javascript Code as a static code analzing. This file defines each check rule. That is, this file has many flags to turn on/off each checking process. JSHint is executed by the grunt tool automatically, because the Gruntfile.js has the task to execute the JSHint.
 
 ## HTML
 
-### /app/window.html
+### [/app/window.html](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/app/window.html)
 
 This is a HTML file for the screen which users see at first when this software is launched. For instance, this HTML file has one button to start mounting the Dropbox storage. The click event is handled by the function defined in the /app/scripts/window.js file. This HTML elements consists of Polymer components.
 
 ## JavaScript
 
+### [/app/scripts/window.js](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/app/scripts/window.js)
+
+This window.js file is in charge of handling each click event fired on the window.html. For instance, there are the events below:
+
+* Mount button click event
+* Setting button click event
+* Opened files limit radio buttons change event
+
+Each event handler is assigned by the assignEventHandlers() function.
+
+
 
 
 ## Other
 
-### /app/manifest.json
+### [/app/manifest.json](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/app/manifest.json)
 
 This is a manifest file which is needed for Chrome Apps.
