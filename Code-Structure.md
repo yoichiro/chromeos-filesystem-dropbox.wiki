@@ -1,3 +1,5 @@
+Code Structure
+
 This document describes you code structure of this software. Mainly, I write down about the directory structure and the purpose of each file.
 
 # Directories
@@ -32,3 +34,19 @@ This software is using [bower](http://bower.io/) to manage packages. This softwa
 ### /.jshintrc
 
 [JSHint](http://jshint.com/) is a software to check the Javascript Code as a static code analzing. This file defines each check rule. That is, this file has many flags to turn on/off each checking process. JSHint is executed by the grunt tool automatically, because the Gruntfile.js has the task to execute the JSHint.
+
+## HTML
+
+### /app/window.html
+
+This is a HTML file for the screen which users see at first when this software is launched. For instance, this HTML file has one button to start mounting the Dropbox storage. The click event is handled by the function defined in the /app/scripts/window.js file. This HTML elements consists of Polymer components.
+
+## JavaScript
+
+
+
+## Other
+
+### /app/manifest.json
+
+This is a manifest file which is needed for Chrome Apps.
