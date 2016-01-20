@@ -53,8 +53,19 @@ This window.js file is in charge of handling each click event fired on the windo
 
 Each event handler is assigned by the assignEventHandlers() function.
 
+#### Mount button click event
+
+When this event fired, the onClickedBtnMount() function is called. The window.js file doesn't have any process to mount the Dropbox. Instead, this event handler delegates the actual process to the background page represented by the background.js file. For instance, the onClickedBtnMount() function sends a message to the background page. The message has one key/value pair: type:"mount".
 
 
+
+#### Setting button click event
+
+When this event fired, the onClickedBtnSettings() function is called. This function opens the setting dialog.
+
+#### Opened files limit radio buttons change event
+
+When this event fired, the onChangedOpenedFilesLimit() function is called. In the function, the selected value is stored with the chrome.storage.local API.
 
 ## Other
 
