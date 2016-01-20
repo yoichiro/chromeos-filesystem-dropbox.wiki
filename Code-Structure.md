@@ -19,7 +19,7 @@ At least, if you are programmer, first you should enter the /app/scripts directo
 
 ## For Building
 
-### /Gruntfile.js
+### [/Gruntfile.js](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/Gruntfile.js)
 
 This file defines all procedures to build this software with [grunt](http://gruntjs.com/).
 
