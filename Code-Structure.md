@@ -69,6 +69,12 @@ When this event fired, the onChangedOpenedFilesLimit() function is called. In th
 
 If a current date is on December, this script shows you a special image.
 
+### [/app/scripts/background.js](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/app/scripts/background.js)
+
+This is a background page script. Mainly, this script has a responsibility of launching the window when users want to mount the Dropbox. Also, this script has an ability to receive the message from the window.js script. When the message received, this script delegates the request of mounting the Dropbox to the [/app/scripts/dropbox_fs.js](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/app/scripts/dropbox_fs.js) script.
+
+This script can know what users want to mount the Dropbox by handling [chrome.fileSystemProvider.onMountRequested](https://developer.chrome.com/extensions/fileSystemProvider#event-onMountRequested) event. When this event fired, this script opens the window.html.
+
 ## Other
 
 ### [/app/manifest.json](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/app/manifest.json)
