@@ -1,5 +1,3 @@
-Code Structure
-
 This document describes you code structure of this software. Mainly, I write down about the directory structure and the purpose of each file.
 
 # Directories
@@ -57,7 +55,7 @@ Each event handler is assigned by the assignEventHandlers() function.
 
 When this event fired, the onClickedBtnMount() function is called. The window.js file doesn't have any process to mount the Dropbox. Instead, this event handler delegates the actual process to the background page represented by the background.js file. For instance, the onClickedBtnMount() function sends a message to the background page. The message has one key/value pair: type:"mount".
 
-
+After sending the message to the background page, the function waits a response. If the response has a success flag, the function closes the window.
 
 #### Setting button click event
 
@@ -66,6 +64,10 @@ When this event fired, the onClickedBtnSettings() function is called. This funct
 #### Opened files limit radio buttons change event
 
 When this event fired, the onChangedOpenedFilesLimit() function is called. In the function, the selected value is stored with the chrome.storage.local API.
+
+#### Other
+
+If a current date is on December, this script shows you a special image.
 
 ## Other
 
