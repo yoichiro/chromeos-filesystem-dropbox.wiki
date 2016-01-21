@@ -7,8 +7,8 @@ This document describes you code structure of this software. Mainly, I write dow
 * [/app/_locales/en](https://github.com/yoichiro/chromeos-filesystem-dropbox/tree/master/app/_locales/en) - There is one message resource file for English.
 * [/app/icons](https://github.com/yoichiro/chromeos-filesystem-dropbox/tree/master/app/icons) - This directory has some image files.
 * [/app/scripts](https://github.com/yoichiro/chromeos-filesystem-dropbox/tree/master/app/scripts) - There are some JavaScript files.
-* [/app/styles](https://github.com/yoichiro/chromeos-filesystem-dropbox/tree/master/app/styles) - There is one css stylesheet definition file.
-* [/test](https://github.com/yoichiro/chromeos-filesystem-dropbox/tree/master/test) - Currently, all files are garbages...
+* [/app/styles](https://github.com/yoichiro/chromeos-filesystem-dropbox/tree/master/app/styles) - There is one css style sheet definition file.
+* [/test](https://github.com/yoichiro/chromeos-filesystem-dropbox/tree/master/test) - Currently, all files are garbage...
 * [/docs](https://github.com/yoichiro/chromeos-filesystem-dropbox/tree/master/docs) - Currently, there is one image file which is referenced by the README.md file.
 
 At least, if you are programmer, first you should enter the /app/scripts directory and see each JavaScript files to understand this app's behaviors.
@@ -31,7 +31,7 @@ This software is using [bower](http://bower.io/) to manage packages. This softwa
 
 ### [/.jshintrc](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/.jshintrc)
 
-[JSHint](http://jshint.com/) is a software to check the Javascript Code as a static code analzing. This file defines each check rule. That is, this file has many flags to turn on/off each checking process. JSHint is executed by the grunt tool automatically, because the Gruntfile.js has the task to execute the JSHint.
+[JSHint](http://jshint.com/) is a software to check the JavaScript Code as a static code analyzing. This file defines each check rule. That is, this file has many flags to turn on/off each checking process. JSHint is executed by the grunt tool automatically, because the Gruntfile.js has the task to execute the JSHint.
 
 ## HTML
 
