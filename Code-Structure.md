@@ -11,7 +11,7 @@ This document describes you code structure of this software. Mainly, I write dow
 * [/test](https://github.com/yoichiro/chromeos-filesystem-dropbox/tree/master/test) - Currently, all files are garbage...
 * [/docs](https://github.com/yoichiro/chromeos-filesystem-dropbox/tree/master/docs) - Currently, there is one image file which is referenced by the README.md file.
 
-At least, if you are programmer, first you should enter the /app/scripts directory and see each JavaScript files to understand this app's behaviors.
+At least, if you are a programmer, first you should enter the /app/scripts directory and see each JavaScript files to understand this app's behaviors.
 
 # Files
 
@@ -71,9 +71,23 @@ If a current date is on December, this script shows you a special image.
 
 ### [/app/scripts/background.js](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/app/scripts/background.js)
 
-This is a background page script. Mainly, this script has a responsibility of launching the window when users want to mount the Dropbox. Also, this script has an ability to receive the message from the window.js script. When the message received, this script delegates the request of mounting the Dropbox to the [/app/scripts/dropbox_fs.js](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/app/scripts/dropbox_fs.js) script.
+This is a background page script. Mainly, this script has a responsibility of launching the window when users want to mount the Dropbox. Also, this script has an ability to receive the message from the window.js script. When the message received, this script delegates the request of mounting the Dropbox to the [/app/scripts/dropbox_fs.js](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/app/scripts/dropbox_fs.js) script. Especially, this script has one DropboxFS instance.
 
 This script can know what users want to mount the Dropbox by handling [chrome.fileSystemProvider.onMountRequested](https://developer.chrome.com/extensions/fileSystemProvider#event-onMountRequested) event. When this event fired, this script opens the window.html.
+
+### [/app/scripts/dropbox_fs.js](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/app/scripts/dropbox_fs.js)
+
+This script file is an implementation for [chrome.fileSystemProvider](https://developer.chrome.com/apps/fileSystemProvider) API. That is, this script has a responsibility of the following:
+
+* When this script receives the request of mounting/unmounting, do mounting.mounting with the chrome.fileSystemProvider.mount()/unmount() API.
+* Handling all events of the chrome.fileSystemProvider API. Each event has a name "on\***Requested", and this script has functions which has the same name of each event.
+* Caching fetched meta data. For instance, Each meta data fetched is stored into [/app/scripts/metadata_cache.js](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/app/scripts/metadata_cache.js). This script improves a performance using the cache mechanism.
+* This software has an ability to mount multiple accounts of Dropbox at the same time. Each connection is represented by DropboxClient class defined in [/app/scripts/dropbox_client.js](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/app/scripts/dropbox_client.js). This script manages multiple DropboxClient instances.
+
+This script defines a DropboxFS class. The DropboxFS instance is created by the background.js.
+
+
+
 
 ## Other
 
