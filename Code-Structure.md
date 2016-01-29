@@ -1,0 +1,1 @@
+Moved: [Code Structure](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/docs/code_structure.md)
