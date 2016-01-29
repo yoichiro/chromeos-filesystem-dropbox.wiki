@@ -92,7 +92,22 @@ This script provides an ability to communicate with Dropbox API server. That is,
 
 OAuth2 Implicit Grant flow is used to identify a user. But, this script doesn't use the Dropbox OAuth2 Implicit Grant flow directly. Instead, uses [chrome.identity](https://developer.chrome.com/extensions/identity) API. 
 
+Basically, there are functions corresponding to each Dropbox API.
 
+* authorize() - [/oauth2/authorize](https://www.dropbox.com/developers-v1/core/docs#oa2-authorize)
+* unauthorize() - [/disable_access_token](https://www.dropbox.com/developers-v1/core/docs#disable-token)
+* getUserInfo() - [/account/info](https://www.dropbox.com/developers-v1/core/docs#account-info)
+* getMetadata() - [/metadata/auto/<path>](https://www.dropbox.com/developers-v1/core/docs#metadata) [/thumbnails/auto/<path>](https://www.dropbox.com/developers-v1/core/docs#thumbnails)
+* readDirectory() - [/metadata/auto/<path>](https://www.dropbox.com/developers-v1/core/docs#metadata)
+* closeFile() - [/commit_chunked_upload/auto/<path>](https://www.dropbox.com/developers-v1/core/docs#commit-chunked-upload)
+* readFile() - [/files/auto/<path>](https://www.dropbox.com/developers-v1/core/docs#files-GET)
+* createDirectory() - [/fileops/create_folder](https://www.dropbox.com/developers-v1/core/docs#fileops-create-folder)
+* deleteEntry() - [/fileops/delete](https://www.dropbox.com/developers-v1/core/docs#fileops-delete)
+* moveEntry() - [/fileops/move](https://www.dropbox.com/developers-v1/core/docs#fileops-move)
+* copyEntry() - [/fileops/copy](https://www.dropbox.com/developers-v1/core/docs#fileops-copy)
+* createFile() - [/files_put/auto/<path>](https://www.dropbox.com/developers-v1/core/docs#files_put)
+* writeFile() - [/commit_chunked_upload/auto/<path>](https://www.dropbox.com/developers-v1/core/docs#commit-chunked-upload) [/chunked_upload](https://www.dropbox.com/developers-v1/core/docs#chunked-upload)
+* truncate() - [/files/auto/<path>](https://www.dropbox.com/developers-v1/core/docs#files-GET) [/commit_chunked_upload/auto/<path>](https://www.dropbox.com/developers-v1/core/docs#commit-chunked-upload) [/chunked_upload](https://www.dropbox.com/developers-v1/core/docs#chunked-upload)
 
 ## Other
 
