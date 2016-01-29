@@ -111,7 +111,11 @@ Basically, there are functions corresponding to each Dropbox API.
 
 ### [/app/scripts/metadata_cache.js](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/app/scripts/metadata_cache.js)
 
-TBD
+This script provides an ability to keep metadata objects. As the result, whole performance is increased because of reducing a network communication. Each metadata object is stored per each directory. That is, the cache key is a directory path.
+
+* put() - Store metadata object array to the cache storage mapped by the specified directory path.
+* get() - Retrieve metadata object/array specified by the directory path/file path.
+* remove() - Delete the metadata object/array specified by the directory path/file path.
 
 ## Other
 
