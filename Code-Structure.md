@@ -109,6 +109,10 @@ Basically, there are functions corresponding to each Dropbox API.
 * writeFile() - [/commit_chunked_upload/auto/\<path>](https://www.dropbox.com/developers-v1/core/docs#commit-chunked-upload) [/chunked_upload](https://www.dropbox.com/developers-v1/core/docs#chunked-upload)
 * truncate() - [/files/auto/\<path>](https://www.dropbox.com/developers-v1/core/docs#files-GET) [/commit_chunked_upload/auto/\<path>](https://www.dropbox.com/developers-v1/core/docs#commit-chunked-upload) [/chunked_upload](https://www.dropbox.com/developers-v1/core/docs#chunked-upload)
 
+### [/app/scripts/metadata_cache.js](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/app/scripts/metadata_cache.js)
+
+TBD
+
 ## Other
 
 ### [/app/manifest.json](https://github.com/yoichiro/chromeos-filesystem-dropbox/blob/master/app/manifest.json)
